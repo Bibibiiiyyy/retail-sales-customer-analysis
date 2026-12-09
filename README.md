@@ -57,7 +57,7 @@ The dataset includes the following columns:
 
 The interactive Power BI dashboard provides an overview of retail sales performance and customer purchasing behavior throughout 2023.
 
-![Retail Sales Analytics Dashboard](retail-sales-dashboard.webp)
+![Retail Sales Analytics Dashboard](retail-sales-dashboard.jpg)
 
 ### Dashboard Highlights
 
